@@ -2,6 +2,16 @@
 
 A Streamlit application for auditing healthcare CSV datasets, performing exploratory data analysis, checking demographic representation and data quality disparities, and exporting CSV/PDF audit reports.
 
+
+## 🚀 Live Demo
+
+Try the application here:
+
+[Healthcare Data Quality Auditor](https://healthcare-data-quality-auditor-iphnmkpjtsncef2hkcsg36.streamlit.app/)
+
+
+
+
 ## Features
 
 - **Data Quality Audit:** Missing values (including blank/whitespace strings and `?` placeholders), duplicate records, invalid values, and inconsistent text formatting.
